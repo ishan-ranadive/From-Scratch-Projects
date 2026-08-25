@@ -3,40 +3,36 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Website</title>
+    <title>Ishan's Expense Tracker</title>
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
     <header>
-        <h1>Welcome to My Website</h1>
-        <nav>
-            <ul>
-                <li><a href="index.html">Home</a></li>
-                <li><a href="about.html">About</a></li>
-                <li><a href="contact.html">Contact</a></li>
-            </ul>
-        </nav>
+        <h1>Track Your Finances</h1>
     </header>
 
-    <main>
-        <section>
-            <h2>About Me</h2>
-            <p>This is a brief introduction about myself and what I do.</p>
-        </section>
+    <div class="container">
+        <h4>Your Balance</h4>
+        <h1 id="balance">$0.00</h1>
 
-        <section>
-            <h2>My Projects</h2>
-            <p>Here are some of the projects I have worked on.</p>
-        </section>
+        
+        <div class="inc-exp-container">
+            <div>
+                <h4>Income</h4>
+                <p id="income" class="money">+$0.00</p>
+            </div>
 
-        <section>
-            <h2>Contact Me</h2>
-            <p>If you would like to get in touch, please use the contact form below.</p>
-        </section>
-    </main>
+            <div>
+                <h4>Income</h4>
+                <p id="income" class="money">+$0.00</p>
+            </div>
+            
+        </div>
+    </div>
+    
 
-    <footer>
-        <p>&copy; 2024 My Website. All rights reserved.</p>
-    </footer>
+
 
     <script src="script.js"></script>
+
+</body> 
